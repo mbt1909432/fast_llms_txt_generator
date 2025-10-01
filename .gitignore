@@ -148,6 +148,9 @@ output/
 *.json
 *.md
 !README.md
+!README-en.md
+!README-zh.md
+!llms_txt.md
 !LICENSE
 
 # API Keys (safety)
